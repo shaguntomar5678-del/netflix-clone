@@ -1,0 +1,133 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Stranger Things",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "category": "Trending"
+    },
+    {
+      "id": "2",
+      "title": "Lockwood And Co",
+      "image": "https://image.tmdb.org/t/p/original/xWi2LPkHkIuyKjEQJmwi3ztPEw0.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "3",
+      "title": "Locke and Key",
+      "image": "https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2019/12/lockeandkey-3.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "4",
+      "title": "Insidious: The Red Door",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/d07phJqCx6z5wILDYqkyraorDPi.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "5",
+      "title": "Shadow and Bone",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_face/mS9O9mjPlwpLTne4JgQlDkgREWA.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "6",
+      "title": "Dead Boy Detectives",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/27acd6f74aa66b0064af222af61e5618817684f9d6d4d3d73ecab541a9e9a287.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "7",
+      "title": "Squid Game",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg",
+      "category": "Top Rated"
+    },
+    
+    {
+      "id": "8",
+      "title": "The Lord of The Rings: The Fellowship of The Ring",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/5m0zjctrxy9HeSAtnGWNLlsnr8z.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "9",
+      "title": "The Conjuring",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+      "category": "Top Rated"
+    },
+    
+    {
+      "id": "10",
+      "title": "All of Us Are Dead",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/z4IP8ZiKctB5U9brfKHYujYBUTD.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "11",
+      "title": "Lord of The Things: Return of the King",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/wNB551TsEb7KFU3an5LwOrgvUpn.jpg",
+      "category": "Top Rated"
+    },
+    {
+      "id": "12",
+      "title": "Family Switch",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/g8Gwitm4CtZBSYhLeSY4Z3Xwwcg.jpg",
+      "category": "Top Rated"
+    },
+    {
+    "id": "13",
+      "title": "Harry Potter and The Deathly Hallows: Part 1",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "14",
+      "title": "The School of Good and Evil",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/6oZeEu1GDILdwezmZ5e2xWISf1C.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "15",
+      "title": "Damsel",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/gh7oa9IKlu5yMveemyJkzLfopuB.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "16",
+      "title": "Hobbit: An Unexpected Journey",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/67DAaVjjFG7qyml1bu34PV17FKS.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "17",
+      "title": "A Good Girl's Guide To Murder",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/yhC5eXV84RJ8rkFW5A8YfROWxKz.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "18",
+      "title": "Murder on the Orient Express",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/iBlfxlw8qwtUS0R8YjIU7JtM6LM.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "19",
+      "title": "Death on the Nile",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/kVr5zIAFSPRQ57Y1zE7KzmhzdMQ.jpg",
+      "category": "Trending"
+    },
+    {
+    "id": "20",
+      "title": "A Haunting In Venice",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/1Xgjl22MkAZQUavvOeBqRehrvqO.jpg",
+      "category": "Trending"
+    },
+    {
+      "id": "21",
+      "title": "It",
+      "image": "https://media.themoviedb.org/t/p/w440_and_h660_face/s5M7kRJGlyFJ9yGS5hsfJ1x5wRb.jpg",
+      "category": "Trending"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
